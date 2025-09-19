@@ -1,0 +1,95 @@
+# --- Node / Frontend ---
+node_modules/
+dist/
+.vite/
+.cache/
+*.tsbuildinfo
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Env / Secrets (提供範例時可建立 .env.example)
+.env
+.env.*
+!.env.example
+
+# Vite / Coverage / Reports
+coverage/
+coverage-final.json
+lcov.info
+
+# Editor / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# System / Misc
+*.swp
+*.swo
+*.orig
+*.retry
+
+# --- Python / Whisper ---
+__pycache__/
+*.py[cod]
+*.so
+.Python
+build/
+develop-eggs/
+dist-py/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+pip-wheel-metadata/
+*.egg-info/
+.venv/
+venv/
+ENV/
+env/
+
+# Whisper / Model Weights (保留資料夾結構，可放一個 .gitkeep)
+functions/model/*.pt
+functions/model/*.bin
+functions/model/*.safetensors
+functions/model/*.ggml*
+functions/model/ffmpeg
+!functions/model/.gitkeep
+
+# Temporary media / exports (如需版本控制請移除此段)
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.webm
+*.mp4
+exports/
+tmp/
+temp/
+
+# OS dumps
+*.DS_Store
+*.apple
+
+# Node REPL history
+.node_repl_history
+
+# Lockfiles (若只想單一鎖檔可刪除不使用的)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Optional: 忽略產生的字幕 / 中間結果 (自行決定)
+*.vtt
+*.srt
